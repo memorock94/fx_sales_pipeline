@@ -1,0 +1,22 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Airflow runtime files & logs
+logs/
+airflow.db
+airflow.cfg
+webserver_config.py
+
+# Generated raw/processed data files (re-created automatically by the pipeline)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
